@@ -81,4 +81,6 @@ docker compose logs -f
 
 ## License
 
-MIT
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE) for details.
+
+The IKEA materials in `test_example/` (`sample.pdf` and `sample.png`) are third-party works and are not covered by this license.
